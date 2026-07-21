@@ -47,3 +47,6 @@ AI:
 
 Developed by Zeynep.
 
+## 🌙 Coming Soon
+
+Dark Mode support is currently under development.
